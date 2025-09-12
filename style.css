@@ -5,6 +5,17 @@
     box-sizing: border-box;
     font-family: "Poppins" sans-serif ;
 }
+@media (max-width: 768px) { /* telas até 768px (tablets/celulares) */
+  body {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) { /* telas até 480px (celulares pequenos) */
+  body {
+    font-size: 14px;
+  }
+}
 section{
     position: relative;
     width: 100%;
